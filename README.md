@@ -59,7 +59,7 @@ Problems referenced in this repository are from LeetCode. This repository is mai
 ---
 
 
-# Leet_Code_Problems
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Math
