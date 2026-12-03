@@ -1,3 +1,64 @@
+# LeetCode Problem Solving
+
+A structured collection of my solutions to coding challenges from [LeetCode](https://leetcode.com/), created to strengthen my problem-solving skills, programming fundamentals, and understanding of data structures and algorithms.
+
+## About This Repository
+
+This repository documents my coding practice and learning progress. Each problem is organized into its own directory, with solutions and supporting explanations where available.
+
+## Languages & Technologies
+
+- **Python** – Problem-solving and algorithm implementation
+- **Java** – Object-oriented programming and coding challenges
+- **SQL** – Database queries and SQL practice
+
+## Topics Covered
+
+- Arrays and Strings
+- Hash Tables
+- Two Pointers
+- Binary Search
+- Sorting
+- Bit Manipulation
+- Recursion
+- Linked Lists
+- Stack
+- Sliding Window
+- Dynamic Programming
+- SQL and Database Queries
+
+## Repository Structure
+
+```text
+Leet_Code_Problems/
+│
+├── 0001-two-sum/
+│   ├── 0001-two-sum.py
+│   ├── 0001-two-sum.java
+│   └── README.md
+│
+├── 0007-reverse-integer/
+├── 0009-palindrome-number/
+├── ...
+│
+└── README.md
+```
+
+## My Learning Goals
+
+- Improve logical thinking and problem-solving ability.
+- Understand time and space complexity.
+- Practice data structures and algorithms.
+- Strengthen Python, Java, and SQL skills.
+- Maintain consistent coding practice.
+
+## Acknowledgement
+
+Problems referenced in this repository are from LeetCode. This repository is maintained for learning and educational purposes.
+
+---
+
+
 # Leet_Code_Problems
 <!---LeetCode Topics Start-->
 # LeetCode Topics
